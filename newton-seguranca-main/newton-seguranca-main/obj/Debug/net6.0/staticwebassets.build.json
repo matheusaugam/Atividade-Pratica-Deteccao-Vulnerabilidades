@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "oq1Plc72kz1wcT+BisBdFVvCoQ9bJmrav1wxTY7U8tQ=",
+  "Source": "NewtonSegurancaAPI",
+  "BasePath": "_content/NewtonSegurancaAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
